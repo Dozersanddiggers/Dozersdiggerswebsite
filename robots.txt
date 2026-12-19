@@ -1,4 +1,13 @@
 User-agent: *
 Allow: /
+Disallow: /thankyou.html
+
+# AI assistants
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
 
 Sitemap: https://dozersanddiggers.com/sitemap.xml
